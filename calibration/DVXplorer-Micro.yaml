@@ -1,0 +1,27 @@
+label: "DVXplorer-Micro-eKalibr"
+id: dvxmicro_ekalibr_calib
+cameras:
+- camera:
+    label: dvs
+    id: 0
+    line-delay-nanoseconds: 0
+    image_height: 480
+    image_width: 640
+    type: pinhole
+    intrinsics:
+      cols: 1
+      rows: 4
+      data: [668.4320220855941, 670.7819765947783, 300.2799833519072, 199.0590721997573]
+    distortion:
+      type: radial-tangential
+      parameters:
+        cols: 1
+        rows: 4
+        data: [-0.3479858619839974, 0.1868103360564801, 0.003404390103536926, 0.004986922116948549]
+  T_B_C:
+    cols: 4
+    rows: 4
+    data: [-0.999680543393171, -0.010786743662364, -0.022857325353083, -0.003998545225813,
+         -0.010528116829181, 0.999879533675094, -0.011405125764620, -0.011936485229509,
+         0.022977595983161, -0.011160837730123, -0.999673679649513, -0.084189878036786,
+         0.0, 0.0, 0.0, 1.0]

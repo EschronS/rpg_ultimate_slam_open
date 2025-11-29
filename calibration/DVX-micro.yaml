@@ -1,0 +1,52 @@
+label: "DVX-micro"
+id: micro1_2
+cameras:
+- camera:
+    label: dvs
+    id: 0
+    line-delay-nanoseconds: 0
+    image_height: 460
+    image_width: 640
+    type: pinhole
+    intrinsics:
+      cols: 1
+      rows: 4
+      data: [668.4320220855941, 670.7819765947783, 300.2799833519072, 199.0590721997573]
+    distortion:
+      type: radial-tangential
+      parameters:
+        cols: 1
+        rows: 4
+        data: [-0.3495528058785035, 0.2218771766646019, 0.004115507157549166, 0.005250727660666874]
+  T_B_C:
+    cols: 4
+    rows: 4
+    data: [ -0.99925613, -0.03483861, 0.01653684, -0.0243255,
+         -0.03511736, 0.99924069, -0.01687632, -0.0108583,
+         -0.01593633, -0.01744449, -0.99972082, -0.0570248,
+          0.0, 0.0, 0.0, 1.0]
+- camera:
+    label: standard
+    id: 1
+    line-delay-nanoseconds: 0
+    image_height: 460
+    image_width: 640
+    type: pinhole
+    intrinsics:
+      cols: 1
+      rows: 4
+      data: [666.2238579633737, 668.7670998464043, 298.6181132166287, 198.1488944673922]
+    distortion:
+      type: radial-tangential
+      parameters:
+        cols: 1
+        rows: 4
+        data: [-0.3495528058785035, 0.2218771766646019, 0.004115507157549166, 0.005250727660666874]
+  T_B_C:
+    cols: 4
+    rows: 4
+    data: [ -0.99925613, -0.03483861, 0.01653684, -0.0243255,
+         -0.03511736, 0.99924069, -0.01687632, -0.0108583,
+         -0.01593633, -0.01744449, -0.99972082, -0.0570248,
+          0.0, 0.0, 0.0, 1.0]
+

@@ -1,4 +1,4 @@
-rostopic: /dvs/imu
+rostopic: /event_camera/imu
 update_rate: 1000.0 #Hz
 
 accelerometer_noise_density: 0.1 #continous
