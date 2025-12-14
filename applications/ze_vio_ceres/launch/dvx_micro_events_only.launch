@@ -11,8 +11,8 @@
     --vio_use_events_and_images=0
     --vio_rescale_intrinsics_for_distortion=true
 
-    --timeshift_cam_imu=2.07555423208055e-06 # IMU delay coming from low-pass filter
-    --calib_filename=$(find ze_vio_ceres)/../../calibration/DVXplorer-Micro.yaml
+    --timeshift_cam_imu=0.001471008982574574 # IMU delay coming from low-pass filter
+    --calib_filename=$(find ze_vio_ceres)/../../calibration/dvxplorer_uslam.yaml
 
     --flagfile=$(find ze_vio_ceres)/cfg/vio_base.conf
     --flagfile=$(find ze_vio_ceres)/cfg/vio_dvx.conf

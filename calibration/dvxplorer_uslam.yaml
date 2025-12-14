@@ -1,0 +1,50 @@
+label: dvxplorer-micro
+id: dvxplorer-micro1
+cameras:
+- camera:
+    label: dvs
+    id: 0
+    line-delay-nanoseconds: 0
+    # image_height: 480
+    # image_width: 640
+    image_height: 240
+    image_width: 320
+    type: pinhole
+    intrinsics:
+      cols: 1
+      rows: 4
+      data:
+      - 690.1819011826693
+      - 694.4766635196357
+      - 322.28584724124
+      - 204.8205219611151
+    distortion:
+      type: radial-tangential
+      parameters:
+        cols: 1
+        rows: 4
+        data:
+        - -0.3851088632672743
+        - 0.4362618151209795
+        - 0.003210592656216088
+        - -0.0008685485889008794
+  T_B_C:
+    cols: 4
+    rows: 4
+    data:
+    - -0.999911734318
+    - -0.013175143119
+    - 0.001714402691
+    - -0.017689139538
+    - -0.013206520778
+    - 0.999716749102
+    - -0.019799226589
+    - -0.011518994928
+    - -0.001453059441
+    - -0.019820120291
+    - -0.999802506223
+    - -0.012513378106
+    - 0.0
+    - 0.0
+    - 0.0
+    - 1.0
