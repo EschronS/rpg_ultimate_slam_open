@@ -19,7 +19,7 @@ def is_non_increasing(ts_list):
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--in", dest="inbag", required=True)
-    p.add_argument("--topic", default="/dvs/events")
+    p.add_argument("--topic", default="/event_camera/events")
     p.add_argument(
         "--limit",
         type=int,
