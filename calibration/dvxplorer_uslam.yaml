@@ -5,10 +5,10 @@ cameras:
     label: dvs
     id: 0
     line-delay-nanoseconds: 0
-    # image_height: 480
-    # image_width: 640
-    image_height: 240
-    image_width: 320
+    image_height: 480
+    image_width: 640
+    # image_height: 240
+    # image_width: 320
     type: pinhole
     intrinsics:
       cols: 1

@@ -11,8 +11,8 @@
     --vio_use_events_and_images=0
     --vio_rescale_intrinsics_for_distortion=true
 
-    --timeshift_cam_imu=0.001471008982574574 # IMU delay coming from low-pass filter
-    --calib_filename=$(find ze_vio_ceres)/../../calibration/dvxplorer_uslam.yaml
+    --timeshift_cam_imu=0.001885806431933259 # IMU delay coming from low-pass filter
+    --calib_filename=$(find ze_vio_ceres)/../../calibration/dvxplorer_uslam2.yaml
 
     --flagfile=$(find ze_vio_ceres)/cfg/vio_base.conf
     --flagfile=$(find ze_vio_ceres)/cfg/vio_dvx.conf
@@ -23,7 +23,7 @@
     --data_size_augmented_event_packet=40000  # max number of events per event frame (should be >= vio_frame_size)
     --vio_frame_size=40000  # each event frame will be drawn with that number of events
     --vio_do_motion_correction=1
-    --noise_event_rate=60000
+    --noise_event_rate=10000
     --vio_frame_norm_factor=4.0
 
     --vio_trace_pose=False
