@@ -1,0 +1,4 @@
+CompileFlags:
+  Compiler: g++-9
+  Add:
+    - -std=gnu++17
