@@ -6,7 +6,7 @@
     args="
 
     --data_source=1  # rosbag
-    --bag_filename=$(find ze_vio_ceres)../../data/$(arg bag_filename)
+    --bag_filename=$(arg bag_filename)
     --vio_use_events=1
     --vio_use_events_and_images=0
     --vio_rescale_intrinsics_for_distortion=true
@@ -26,7 +26,8 @@
     --noise_event_rate=10000
     --vio_frame_norm_factor=4.0
 
-    --vio_trace_pose=False
+    --vio_trace_pose=True
+    --log_dir=/tmp/uslamrun
     --vmodule=feature_tracker=0
     --colorlogtostderr=1
     --logtostderr=1
