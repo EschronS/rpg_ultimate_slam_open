@@ -1,6 +1,7 @@
 #!/bin/bash
 
-sr
+source /opt/ros/noetic/setup.bash
+source /home/erik/uslam_ws/devel/setup.bash
 ROSNODE_PATH="/home/erik/uslam_ws/src/rpg_ultimate_slam_open/applications/ze_vio_ceres"
 BAGPATH="${1:-$(find ~/bags -name '*.bag' | fzf)}"
 BAGNAME=$(basename "$BAGPATH" .bag)
