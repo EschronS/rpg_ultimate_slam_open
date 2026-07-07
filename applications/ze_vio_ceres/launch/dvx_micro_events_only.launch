@@ -1,5 +1,6 @@
 <launch>
   <arg name="bag_filename"   default="data/micro1_3_merged.bag" />
+  <arg name="viz"           default="true" />
 
   <node name="ze_vio_ceres" pkg="ze_vio_ceres" type="ze_vio_ceres_node"
     output="screen" required="true"
@@ -37,6 +38,6 @@
     ">
   </node>
 
-  <node name="visualisation" pkg="rviz" type="rviz" output="screen" args="-d $(find ze_visualization)/rviz/ze.rviz" />
+  <node if="$(arg viz)" name="visualisation" pkg="rviz" type="rviz" output="screen" args="-d $(find ze_visualization)/rviz/ze.rviz" />
 
 </launch>
