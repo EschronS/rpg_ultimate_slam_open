@@ -18,7 +18,7 @@
     --flagfile=$(find ze_vio_ceres)/cfg/vio_base.conf
     --flagfile=$(find ze_vio_ceres)/cfg/vio_dvx.conf
 
-    --data_interval_between_event_packets=4  # events-only pipeline: interval between successive event frames.
+    --data_interval_between_event_packets=5  # events-only pipeline: interval between successive event frames.
     --data_use_time_interval=true  # events-only pipeline: if true, data_interval_between_event_packets is interpreted as milliseconds, otherwise as number of events
 
     --data_size_augmented_event_packet=80000  # max number of events per event frame (should be >= vio_frame_size)
